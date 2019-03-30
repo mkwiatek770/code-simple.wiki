@@ -1,1 +1,1 @@
-Welcome to the code-simple wiki!
+![](https://i.imgur.com/kTNgjQP.png)
